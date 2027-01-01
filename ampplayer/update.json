@@ -1,0 +1,8 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0",
+  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/ampplayer-v1.0/AmpPlayer-v1.0.apk",
+  "sha256": "da1444f4cfc0281222322d96cf2ab0be5a27d4b256aa38704d615bf740a39678",
+  "notes": "AmpPlayer 首版：Winamp 經典風音樂播放器。本機音樂掃描播放、線上串流網址（MP3/AAC/HLS/.pls/.m3u）、自動搜尋同步歌詞（LRCLIB）、10 段 EQ＋預設音效、背景播放與通知控制。",
+  "minVersionCode": 0
+}
