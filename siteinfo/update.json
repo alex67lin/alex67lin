@@ -1,0 +1,18 @@
+{
+  "online": {
+    "versionCode": 14,
+    "versionName": "1.11-on-line",
+    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-v14/Siteinfo-on-line.apk",
+    "sha256": "1031781390607cb4741860a34946a86ba31ba73f2e5537e859848d5853f77f27",
+    "notes": "新增 GitHub 自動更新：開啟 App 自動檢查新版，下載驗證後按安裝覆寫升級，站點資料保留。",
+    "minVersionCode": 0
+  },
+  "offline": {
+    "versionCode": 14,
+    "versionName": "1.12-off-line",
+    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-v14/Siteinfo-off-line.apk",
+    "sha256": "e02b9a52f435c4514e47208e438cdd869eecfd7117cf2abbdb668570f538ecc2",
+    "notes": "新增 GitHub 自動更新：開啟 App 自動檢查新版，下載驗證後按安裝覆寫升級，站點資料與離線地圖保留。",
+    "minVersionCode": 0
+  }
+}
