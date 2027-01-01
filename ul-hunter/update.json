@@ -1,8 +1,1 @@
-{
-  "versionCode": 16,
-  "versionName": "2.5",
-  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/ul-v2.5/UL-Interference-Hunter-v2.5.apk",
-  "sha256": "89c6688470cd4fcd47919e91416846bea05ea4e6963c9a5fb5d5dbed893695eb",
-  "notes": "Monitor 表格一屏全顯示免橫向捲動，只省略讀不到的 eNB/CID 欄，欄位順序不變。",
-  "minVersionCode": 0
-}
+{"apkUrl":"https://github.com/alex67lin/alex67lin/releases/download/ul-v2.6/UL-Interference-Hunter-v2.6.apk","minVersionCode":0,"notes":"Monitor 標題與資料字縮小一級，六欄完整顯示不擠不截斷，配置順序不變。","sha256":"be113ad2ad364b5185cb428ecff9d4cac8adf748c255dd8ec71d5f47518fc809","versionCode":17,"versionName":"2.6"}
