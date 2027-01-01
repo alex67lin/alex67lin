@@ -1,0 +1,8 @@
+{
+  "versionCode": 5,
+  "versionName": "1.4",
+  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/duty-roster-v1.4/DutyRoster-v1.4.apk",
+  "sha256": "84a1a654385b873ab6c8c1fc6761a59071d0abf944e46dd6ab6cd73f25050a51",
+  "notes": "新增 GitHub 自動更新：開啟 App 自動檢查新版，下載後按安裝覆寫升級，設定與換班保留。",
+  "minVersionCode": 0
+}
