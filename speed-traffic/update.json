@@ -1,8 +1,1 @@
-{
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/speed-traffic-v1.0/SpeedTraffic-v1.0.apk",
-  "sha256": "eca8508e8a0a8c6f09baec15b2b7dde8862ae2838837bfe141adeaf875d1a501",
-  "notes": "路況測速首版：固定測速（警政署開放資料）、科技執法與三腳架警示架構、即時路況與 CCTV（高速公路局交通資料庫）、前方壅塞路段影像預覽與替代路徑建議、背景浮窗、目的地沿途預警、GitHub 自動更新。",
-  "minVersionCode": 0
-}
+{"versionCode":2,"versionName":"1.1","apkUrl":"https://github.com/alex67lin/alex67lin/releases/download/speed-traffic-v1.1/SpeedTraffic-v1.1.apk","sha256":"c38b52dafe692765ca93115bc801485a3d7a59c811e2ca39404727f3d7277828","notes":"移除導航/目的地介面；儀表板大按鈕「背景執行＋開啟 Google 地圖」一鍵背景警示＋浮窗並開啟地圖；前方預警以 GPS 位置與行進方向為準。","minVersionCode":0}
