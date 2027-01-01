@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
-  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/ampplayer-v1.2/AmpPlayer-v1.2.apk",
-  "sha256": "fdd8fc7504e9975c414a78bc9c267143502b280a0a317715903dd8f2818b152d",
-  "notes": "v1.2：全新清新皮膚（清新薄荷／天空藍／奶油拿鐵／葡萄汽水／霧灰簡約／夜幕）；歌單自動定位正在播放；電台清單一屏多台、逐台加入最愛；歌詞控制移到底部小按鈕；播放錯誤提示修正；底線歌名（歌手_歌名）歌詞搜尋加強。",
+  "versionCode": 4,
+  "versionName": "1.3",
+  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/ampplayer-v1.3/AmpPlayer-v1.3.apk",
+  "sha256": "daa30eefc7fe18789e40df04555b95cd510aa818d229558cb9e5760e2cbe6012",
+  "notes": "v1.3：電台點選直接試聽播放（再點暫停/續播）；試聽中一鍵加入最愛；全部/最愛切換；影音串流電台標示無法播放；新圖示（天空圓鈕）。",
   "minVersionCode": 0
 }
