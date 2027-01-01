@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/ampplayer-v1.1/AmpPlayer-v1.1.apk",
-  "sha256": "da05d534c3b952a06ffb12fb08e8f5d1bb5001762477c185d72e731886b2874f",
-  "notes": "v1.1：歌詞搜尋加強（清理歌名、繁簡互轉、多輪嘗試）、歌詞版本切換、偏移校正、手動貼上歌詞；新增五款皮膚（經典綠／午夜藍／櫻花粉／復古琥珀／極簡淺色）；新增電台分頁，自動加入台灣網路電台（約 180 台，可搜尋、最愛），自訂串流保留。",
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/ampplayer-v1.2/AmpPlayer-v1.2.apk",
+  "sha256": "fdd8fc7504e9975c414a78bc9c267143502b280a0a317715903dd8f2818b152d",
+  "notes": "v1.2：全新清新皮膚（清新薄荷／天空藍／奶油拿鐵／葡萄汽水／霧灰簡約／夜幕）；歌單自動定位正在播放；電台清單一屏多台、逐台加入最愛；歌詞控制移到底部小按鈕；播放錯誤提示修正；底線歌名（歌手_歌名）歌詞搜尋加強。",
   "minVersionCode": 0
 }
