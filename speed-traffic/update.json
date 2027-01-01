@@ -1,0 +1,8 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0",
+  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/speed-traffic-v1.0/SpeedTraffic-v1.0.apk",
+  "sha256": "50fb7b5b2687a77e6c5327d4d2207858a7c8398b95d0a9a3e7aedc6b5dc1a440",
+  "notes": "路況測速首版：固定測速（警政署開放資料）、科技執法與三腳架警示架構、即時路況與 CCTV（高速公路局交通資料庫）、背景浮窗、目的地沿途預警、GitHub 自動更新。",
+  "minVersionCode": 0
+}
