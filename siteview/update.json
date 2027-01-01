@@ -1,0 +1,8 @@
+{
+  "versionCode": 8,
+  "versionName": "1.7",
+  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteview-v1.7/SiteView-v1.7.apk",
+  "sha256": "0e510763f01908bf63a11c3408e29be76dd65b62177e12cbc16ba0bc6e33455a",
+  "notes": "新增 GitHub 自動更新：開啟 App 自動檢查新版，下載驗證後按安裝覆寫升級，照片與紀錄保留。",
+  "minVersionCode": 0
+}
