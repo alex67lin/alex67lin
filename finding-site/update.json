@@ -1,0 +1,7 @@
+{
+  "versionCode": 15,
+  "versionName": "2.4",
+  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/finding-site-v2.4/FindingSite-v2.4.apk",
+  "sha256": "2a0c01884e2b927294a88c85f8a114eed7e5080c2a2aa7341923ebad51579b4d",
+  "notes": "開啟 App 自動檢查更新（GitHub）；篩選移到搜尋列右邊；地圖彈窗照片小圖；TA 無效值顯示 -"
+}
