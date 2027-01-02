@@ -1,18 +1,18 @@
 {
   "online": {
-    "versionCode": 20,
-    "versionName": "1.17-on-line",
-    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-v20/Siteinfo-on-line.apk",
-    "sha256": "6966a6f5a169d16243497658db2b715a8693f3d87ecbfc455843ad363f0f9577",
-    "notes": "標題列按鈕間距加大防誤按：匯入／匯出／更新觸控範圍放大，標題仍單行。",
+    "versionCode": 21,
+    "versionName": "1.18-on-line",
+    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-v21/Siteinfo-on-line.apk",
+    "sha256": "43de96b185dd8e84f3a3b0114020e6167e7a1704ea6583dec61f186f4997b356",
+    "notes": "地圖操作殘影修正：縮放時不再新舊圖磚/圖釘疊影，手勢結束圖釘單份顯示，平移不變。標題單行、匯入/匯出/更新間距防誤按維持。",
     "minVersionCode": 0
   },
   "offline": {
-    "versionCode": 20,
-    "versionName": "1.18-off-line",
-    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-v20/Siteinfo-off-line.apk",
-    "sha256": "4dcef805a684d47bd27304ef4a4ed635f8b2316f6059f739bc9f72bc6f304a4f",
-    "notes": "標題列按鈕間距加大防誤按：匯入／匯出／更新觸控範圍放大，標題仍單行。地圖頁「離線」按鈕同步加大。",
+    "versionCode": 21,
+    "versionName": "1.19-off-line",
+    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-v21/Siteinfo-off-line.apk",
+    "sha256": "7678940a4b7d01dca4e182cb35bac837d6b412acb6d03a738fd046e1b4a891e4",
+    "notes": "地圖操作殘影修正：縮放時不再新舊圖磚/圖釘疊影，手勢結束圖釘單份顯示，平移不變。標題單行、匯入/匯出/更新間距防誤按維持。",
     "minVersionCode": 0
   }
 }
