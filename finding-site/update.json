@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "2.4",
-  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/finding-site-v2.4/FindingSite-v2.4.apk",
-  "sha256": "2a0c01884e2b927294a88c85f8a114eed7e5080c2a2aa7341923ebad51579b4d",
-  "notes": "開啟 App 自動檢查更新（GitHub）；篩選移到搜尋列右邊；地圖彈窗照片小圖；TA 無效值顯示 -"
+  "versionCode": 16,
+  "versionName": "2.5",
+  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/finding-site-v2.5/FindingSite-v2.5.apk",
+  "sha256": "6567a9d56de994800e5718c6c4eb1e371bfa5baa0ae58bd43b36c00773902a8d",
+  "notes": "地圖新增內政部圖層（一般/衛星/內政部）；打卡地址查無門牌自動 OSM 補查並標示來源；表單小地圖點選修正座標"
 }
