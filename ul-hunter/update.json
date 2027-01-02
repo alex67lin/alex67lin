@@ -1,8 +1,8 @@
 {
-  "versionCode": 23,
-  "versionName": "3.2",
-  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/ul-v3.2/UL-Interference-Hunter-v3.2.apk",
-  "sha256": "b57098427f1c7dbcca4db12448345d25e57a818e835e7af931e9e151bf73ba8a",
-  "notes": "地圖操作殘影修正：縮放時不再新舊圖磚/圖釘疊影，平移不變。",
+  "versionCode": 24,
+  "versionName": "3.3",
+  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/ul-v3.3/UL-Interference-Hunter-v3.3.apk",
+  "sha256": "820ec64851a970dedfdc5978cafa43674971bcf8a27ef78c5000bfc96338d0b9",
+  "notes": "地圖新增返回目前位置圓鈕：右下圓形準心，點了置中目前位置藍點；長按選單出現時上移不被擋。",
   "minVersionCode": 0
 }
