@@ -1,18 +1,18 @@
 {
   "online": {
-    "versionCode": 23,
-    "versionName": "1.20-on-line",
-    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-v23/Siteinfo-on-line.apk",
-    "sha256": "c20eec045f2ca303bc78bfc93e81c620672212e5948ba852477d6a0f4d9b3abb",
-    "notes": "返回目前位置圓鈕下移到地圖下方 3/4 處靠右，不擋 + 鈕/圖層/縮放；長按選單/站台卡片會擋時自動上移避開。標題單行、匯入/匯出/更新間距維持。",
+    "versionCode": 24,
+    "versionName": "1.21-on-line",
+    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-v24/Siteinfo-on-line.apk",
+    "sha256": "593a975768e6114b1107dccc2612c2379b78a97a650d858dbc0cb0b4901ee1f2",
+    "notes": "埋入遠端停用開關與裝置碼白名單：長按標題可看本機裝置碼，登記白名單後不受停用影響。斷網寬限 7 天，資料保留。",
     "minVersionCode": 0
   },
   "offline": {
-    "versionCode": 23,
-    "versionName": "1.21-off-line",
-    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-v23/Siteinfo-off-line.apk",
-    "sha256": "98778b7ca8eeb85ea9b9edc55543e39a24f4115587b86cca5f25ee0bca36ab07",
-    "notes": "返回目前位置圓鈕下移到地圖下方 3/4 處靠右，不擋 + 鈕/圖層/縮放；長按選單/站台卡片會擋時自動上移避開。標題單行、匯入/匯出/更新間距維持。",
+    "versionCode": 24,
+    "versionName": "1.22-off-line",
+    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-v24/Siteinfo-off-line.apk",
+    "sha256": "15e0aadb4f88a8450319d16ea23082039e56514a1b1ccbb4adc7f93f1fd2aa10",
+    "notes": "埋入遠端停用開關與裝置碼白名單：長按標題可看本機裝置碼，登記白名單後不受停用影響。斷網寬限 7 天，資料保留。",
     "minVersionCode": 0
   }
 }
