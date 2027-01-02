@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "2.8",
-  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/finding-site-v2.8/FindingSite-v2.8.apk",
-  "sha256": "f4d6ce9e618ef61e383e1db045e8ea1acba4bac7c7f12d5a0a45adb15ef77ffd",
-  "notes": "打卡鄉鎮以國土測繪行政區查詢為準，邊界附近不再判錯鄉鎮"
+  "versionCode": 20,
+  "versionName": "2.9",
+  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/finding-site-v2.9/FindingSite-v2.9.apk",
+  "sha256": "24e33cd29befffac450495c00e64a5a21d6b55ad296d2baf93b06498a69f2141",
+  "notes": "更新移至右上角，匯入/匯出/更新一行並列"
 }
