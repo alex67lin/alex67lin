@@ -1,18 +1,18 @@
 {
   "online": {
-    "versionCode": 24,
-    "versionName": "1.21-on-line",
-    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-v24/Siteinfo-on-line.apk",
-    "sha256": "593a975768e6114b1107dccc2612c2379b78a97a650d858dbc0cb0b4901ee1f2",
-    "notes": "埋入遠端停用開關與裝置碼白名單：長按標題可看本機裝置碼，登記白名單後不受停用影響。斷網寬限 7 天，資料保留。",
+    "versionCode": 25,
+    "versionName": "1.22-on-line",
+    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-v25/Siteinfo-on-line.apk",
+    "sha256": "0b99ed70d4d49008b5eec551cb234e995329c8fe352419e90cd0a3eb3ebdd8ca",
+    "notes": "預設鎖住，白名單授權：安裝後顯示裝置碼，登記白名單後重新檢查開通；移出白名單即鎖定。資料保留。",
     "minVersionCode": 0
   },
   "offline": {
-    "versionCode": 24,
-    "versionName": "1.22-off-line",
-    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-v24/Siteinfo-off-line.apk",
-    "sha256": "15e0aadb4f88a8450319d16ea23082039e56514a1b1ccbb4adc7f93f1fd2aa10",
-    "notes": "埋入遠端停用開關與裝置碼白名單：長按標題可看本機裝置碼，登記白名單後不受停用影響。斷網寬限 7 天，資料保留。",
+    "versionCode": 25,
+    "versionName": "1.23-off-line",
+    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-v25/Siteinfo-off-line.apk",
+    "sha256": "a90727076296fbc02cc3acfe92fe727c52f9ed92c73a29afa44dc767c1c82a1d",
+    "notes": "預設鎖住，白名單授權：安裝後顯示裝置碼，登記白名單後重新檢查開通；移出白名單即鎖定。資料保留。",
     "minVersionCode": 0
   }
 }
