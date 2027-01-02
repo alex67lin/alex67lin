@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "2.6",
-  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/finding-site-v2.6/FindingSite-v2.6.apk",
-  "sha256": "ba3b6bc0404c256aea206d0860b93aabe73addee65a48a25b50c4b1004869651",
-  "notes": "地圖縮放鈕下移不被圖層切換遮住；衛星/內政部圖層放大上限保持清晰"
+  "versionCode": 18,
+  "versionName": "2.7",
+  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/finding-site-v2.7/FindingSite-v2.7.apk",
+  "sha256": "b0f729255f02971c5076c75e9e5a188816ef8df0ff3ea20c87eff86e5adce20d",
+  "notes": "內政部圖層恢復放大到門牌標籤出現的倍率"
 }
