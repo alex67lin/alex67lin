@@ -2,5 +2,5 @@
   "enabled": true,
   "expiresAt": null,
   "minVersionCode": 0,
-  "whitelist": []
+  "whitelist": ["QMFD-A5SN"]
 }
