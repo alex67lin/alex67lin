@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "2.7",
-  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/finding-site-v2.7/FindingSite-v2.7.apk",
-  "sha256": "b0f729255f02971c5076c75e9e5a188816ef8df0ff3ea20c87eff86e5adce20d",
-  "notes": "內政部圖層恢復放大到門牌標籤出現的倍率"
+  "versionCode": 19,
+  "versionName": "2.8",
+  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/finding-site-v2.8/FindingSite-v2.8.apk",
+  "sha256": "f4d6ce9e618ef61e383e1db045e8ea1acba4bac7c7f12d5a0a45adb15ef77ffd",
+  "notes": "打卡鄉鎮以國土測繪行政區查詢為準，邊界附近不再判錯鄉鎮"
 }
