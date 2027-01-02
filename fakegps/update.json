@@ -1,7 +1,1 @@
-{
-  "versionCode": 12,
-  "versionName": "1.11",
-  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/fakegps-v1.11/FakeGPS-v1.11.apk",
-  "sha256": "506f48483cca93df61e7fe751bd3fdb9c74f9b74132e92932e7e6f4605caf9d8",
-  "notes": "返回目前位置準心改為圓鈕，移到地圖中間靠右；圖層切換與縮放鈕上移避開，不擋其他按鈕。"
-}
+{"versionCode": 13, "versionName": "1.12", "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/fakegps-v1.12/FakeGPS-v1.12.apk", "sha256": "ff68858439fe8f3ceeade209a66823cccb41cd849afa730e67a7976598935bc9", "notes": "返回目前位置準心圓鈕下移到地圖下方 3/4 靠右，不擋啟用鈕/座標卡/圖層/縮放。中央圖釘與模擬功能不動，覆蓋保留收藏/設定。", "minVersionCode": 0}
