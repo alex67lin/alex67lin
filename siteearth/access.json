@@ -1,1 +1,8 @@
-{"enabled": true, "expiresAt": null, "minVersionCode": 0, "whitelist": []}
+{
+  "enabled": true,
+  "expiresAt": null,
+  "minVersionCode": 0,
+  "whitelist": [
+    "U3S8-3DXG"
+  ]
+}
