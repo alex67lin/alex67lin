@@ -1,18 +1,18 @@
 {
   "online": {
-    "versionCode": 17,
-    "versionName": "1.14-on-line",
-    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-v17/Siteinfo-on-line.apk",
-    "sha256": "0fd88dd97191533d28b20fd3d64aa79c422b65f2ebe9fdf50ff0da1c5fa6242b",
-    "notes": "修正長按標記選單：定位鈕移到選單上方不再擋住分享座標；反查地址簡化一行（如彰化縣芬園鄉嘉北街742號），分享內容同步簡化。",
+    "versionCode": 18,
+    "versionName": "1.15-on-line",
+    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-v18/Siteinfo-on-line.apk",
+    "sha256": "9b68096b114af5106a5dff408c1bb88dab57ee55bc1326cd74263fe4f19b2f94",
+    "notes": "更新按鈕拉到右上角，與匯入、匯出並列（Site Info 與 Site Map 兩頁），點按直接檢查更新；匯出回復直接匯出 CSV。",
     "minVersionCode": 0
   },
   "offline": {
-    "versionCode": 17,
-    "versionName": "1.15-off-line",
-    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-v17/Siteinfo-off-line.apk",
-    "sha256": "ba16d47692285640bbee63a9a190ddd7f2945d4c5d3682b07dd4e1370dfbad0b",
-    "notes": "修正長按標記選單：定位鈕移到選單上方不再擋住分享座標；反查地址簡化一行（如彰化縣芬園鄉嘉北街742號），分享內容同步簡化。",
+    "versionCode": 18,
+    "versionName": "1.16-off-line",
+    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-v18/Siteinfo-off-line.apk",
+    "sha256": "96b169439d7e1be217bb860548dd6c12097d3f09d42303b3d1e5ffe340c58c41",
+    "notes": "更新按鈕拉到右上角，與匯入、匯出並列（Site Info 與 Site Map 兩頁），點按直接檢查更新；匯出回復直接匯出 CSV。",
     "minVersionCode": 0
   }
 }
