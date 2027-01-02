@@ -1,1 +1,8 @@
-{"apkUrl":"https://github.com/alex67lin/alex67lin/releases/download/ul-v2.9/UL-Interference-Hunter-v2.9.apk","minVersionCode":0,"notes":"地圖介面修正：內政部/一般/衛星改小按鈕浮地圖右上不佔版面，地圖卡移地圖頁最上方、進頁捲回頂端，圖層按鈕與縮放鈕完整露出不被分頁列擋。","sha256":"3f816187f35ad0e11941243dadbdc1d66a22741a51acfc4f91321458ba9cf86e","versionCode":20,"versionName":"2.9"}
+{
+  "versionCode": 21,
+  "versionName": "3.0",
+  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/ul-v3.0/UL-Interference-Hunter-v3.0.apk",
+  "sha256": "f5cbf97f743ae634901d9f5f6a1150148fce6946079c07f32a89af01e533167e",
+  "notes": "緊急修復 v2.9 一開就閃退：cellfile 背景載入與測速執行緒重寫，啟動防護+crash log。",
+  "minVersionCode": 0
+}
