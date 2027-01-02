@@ -1,1 +1,7 @@
-{"apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/fakegps-v1.9/FakeGPS-v1.9.apk", "minVersionCode": 0, "notes": "Fake GPS 位置模擬 v1.9：座標卡加行政區。接國土測繪中心免費開放 API（TownVillagePointQuery1，免申請免金鑰），拖曳停下或搜尋/收藏/座標跳轉後，左下座標卡上方顯示圖釘落點的縣市＋鄉鎮市區＋村里，幫忙確認位置對不對；查詢失敗不顯示、不影響模擬。其他版面與功能不變，覆蓋升級保留收藏與設定。", "sha256": "fd08e4bf1138edcd30ff24d2f03894b78f24fd15f45f87e7a2ba64b9e004bd4a", "versionCode": 10, "versionName": "1.9"}
+{
+  "versionCode": 11,
+  "versionName": "1.10",
+  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/fakegps-v1.10/FakeGPS-v1.10.apk",
+  "sha256": "b9a23026ce81106a081263df268969cdacddc8a5c904689b91b42ace11c33535",
+  "notes": "地圖操作殘影修正：關閉圖磚淡入淡出，縮放時暫隱覆蓋層、結束單份顯示，平移不隱藏。"
+}
