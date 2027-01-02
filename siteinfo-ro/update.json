@@ -1,0 +1,10 @@
+{
+  "ro": {
+    "versionCode": 1,
+    "versionName": "1.0-ro",
+    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-ro-v1/Siteinfo-RO.apk",
+    "sha256": "9d9af8c7707ab7754de02c6dfa9272db0843df5a097136569bcbf8ccc7319de3",
+    "notes": "Site Info RO 版首版：獨立安裝、取消匯出、只能匯入、無白名單鎖定、開啟強制升版。",
+    "minVersionCode": 0
+  }
+}
