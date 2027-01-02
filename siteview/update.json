@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "1.12",
-  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteview-v1.12/SiteView-v1.12.apk",
-  "sha256": "a2d1234212bd8263652e646127fab0174f92ab51653b71748fc5dda9344ffdc5",
-  "notes": "地圖長按標記（照 SiteInfo）：平時地圖乾淨不顯示標記功能，長按約半秒落紅針才出現地址＋座標與導航/街景/分享座標/取消標記；選單出現時右下圓點自動上移不被擋。實景顯示、照片、扇形與相簿行為不變。",
+  "versionCode": 14,
+  "versionName": "1.13",
+  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteview-v1.13/SiteView-v1.13.apk",
+  "sha256": "0f2e1953dd09e99f67e353198604d6ebb834ae16cce278ea6e29890010633899",
+  "notes": "地圖殘影修正：縮放時不再出現圖磚/圖釘新舊疊影，手勢中覆蓋層暫隱、結束單份顯示，平移不變。實景顯示、照片、扇形與相簿行為不變。",
   "minVersionCode": 0
 }
