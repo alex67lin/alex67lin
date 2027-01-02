@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
-  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteview-v1.9/SiteView-v1.9.apk",
-  "sha256": "6524cabf5324421a9ba47dd2efa626a59aa0c559cbf8cf60f2b0da51f67d72a5",
-  "notes": "實景照片存相簿加分享：拍完自動存入相簿 Pictures/SiteView，可自由選 LINE 等分享；舊照片第一次開啟自動補存相簿；地圖點照片新增「分享」按鈕跳系統分享選單。App 刪除照片會連相簿那份一起刪，相簿刪除不影響地圖紀錄。",
+  "versionCode": 11,
+  "versionName": "1.10",
+  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteview-v1.10/SiteView-v1.10.apk",
+  "sha256": "650cff1feb550799431cd160c8f754eda421a3e879fb6dab39100e8ddc2de7e7",
+  "notes": "圖資統一：地圖與站高點建築地圖改三段切換「內政部（預設，z19 門牌）／一般／衛星（國土測繪正射影像＋門牌標籤）」，與 SiteEarth、Fake GPS、Finding Site 相同來源，選擇會記住。實景顯示、照片、扇形與相簿行為不變。",
   "minVersionCode": 0
 }
