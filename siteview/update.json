@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "1.10",
-  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteview-v1.10/SiteView-v1.10.apk",
-  "sha256": "650cff1feb550799431cd160c8f754eda421a3e879fb6dab39100e8ddc2de7e7",
-  "notes": "圖資統一：地圖與站高點建築地圖改三段切換「內政部（預設，z19 門牌）／一般／衛星（國土測繪正射影像＋門牌標籤）」，與 SiteEarth、Fake GPS、Finding Site 相同來源，選擇會記住。實景顯示、照片、扇形與相簿行為不變。",
+  "versionCode": 12,
+  "versionName": "1.11",
+  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteview-v1.11/SiteView-v1.11.apk",
+  "sha256": "00666f10b8777618a394a53cb0e35e5d5099d92435d3fae38f6ae91b26899b40",
+  "notes": "版面調整：「更新」拉到右上角（四個分頁都能點）；GPS 精度/方位移到地圖右側第二列小膠囊，不擋內政部/一般/衛星圖層切換；地圖下方按鈕列移除，我的位置/清除扇形改右下小圓點（上垃圾桶清除先確認、下準心點了返回我的位置）。實景顯示、照片、扇形與相簿行為不變。",
   "minVersionCode": 0
 }
