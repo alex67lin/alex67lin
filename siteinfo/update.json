@@ -1,18 +1,18 @@
 {
   "online": {
-    "versionCode": 16,
-    "versionName": "1.13-on-line",
-    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-v16/Siteinfo-on-line.apk",
-    "sha256": "2235c304ad93b285dab405705379c040bce81d9d31f04520f8a00afb73eae308",
-    "notes": "Site Map 新增長按標記：平時不顯示，長按地圖落紅針後跳選單，可導航（路線預覽）、街景、分享座標，附反查地址。",
+    "versionCode": 17,
+    "versionName": "1.14-on-line",
+    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-v17/Siteinfo-on-line.apk",
+    "sha256": "0fd88dd97191533d28b20fd3d64aa79c422b65f2ebe9fdf50ff0da1c5fa6242b",
+    "notes": "修正長按標記選單：定位鈕移到選單上方不再擋住分享座標；反查地址簡化一行（如彰化縣芬園鄉嘉北街742號），分享內容同步簡化。",
     "minVersionCode": 0
   },
   "offline": {
-    "versionCode": 16,
-    "versionName": "1.14-off-line",
-    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-v16/Siteinfo-off-line.apk",
-    "sha256": "21c39e7af15841f3126bf96b5f3199fef3cb67256bdf7d7c3640f2afe1429079",
-    "notes": "Site Map 新增長按標記：平時不顯示，長按地圖落紅針後跳選單，可導航（路線預覽）、街景、分享座標，附反查地址。",
+    "versionCode": 17,
+    "versionName": "1.15-off-line",
+    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-v17/Siteinfo-off-line.apk",
+    "sha256": "ba16d47692285640bbee63a9a190ddd7f2945d4c5d3682b07dd4e1370dfbad0b",
+    "notes": "修正長按標記選單：定位鈕移到選單上方不再擋住分享座標；反查地址簡化一行（如彰化縣芬園鄉嘉北街742號），分享內容同步簡化。",
     "minVersionCode": 0
   }
 }
