@@ -1,8 +1,8 @@
 {
-  "versionCode": 21,
-  "versionName": "2.10",
-  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/finding-site-v2.10/FindingSite-v2.10.apk",
-  "sha256": "70dd9b16df8ad2a0965294cce1894dae00c47100cd4d13718207ac4f22c08775",
-  "notes": "地圖殘影修正：縮放時圖釘/標籤不再殘影，主地圖與小地圖同步；清單右上角匯入/匯出/更新一行。覆蓋保留紀錄與照片。",
+  "versionCode": 22,
+  "versionName": "2.11",
+  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/finding-site-v2.11/FindingSite-v2.11.apk",
+  "sha256": "a7b51ad49068cead3c89dbe1816e68b0b41f65b9db289197b169be25c29a7f75",
+  "notes": "返回目前位置改圓形準心鈕，地圖中間靠右，不擋圖層/縮放/打卡鈕。覆蓋保留紀錄與照片。",
   "minVersionCode": 0
 }
