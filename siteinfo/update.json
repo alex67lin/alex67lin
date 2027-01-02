@@ -1,18 +1,18 @@
 {
   "online": {
-    "versionCode": 14,
-    "versionName": "1.11-on-line",
-    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-v14/Siteinfo-on-line.apk",
-    "sha256": "1031781390607cb4741860a34946a86ba31ba73f2e5537e859848d5853f77f27",
-    "notes": "新增 GitHub 自動更新：開啟 App 自動檢查新版，下載驗證後按安裝覆寫升級，站點資料保留。",
+    "versionCode": 15,
+    "versionName": "1.12-on-line",
+    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-v15/Siteinfo-on-line.apk",
+    "sha256": "299bbfed7976401ba0b31d002e7e588fc94360da46d609e757b2ba18178d3c81",
+    "notes": "地圖圖資統一：內政部（預設，z19 門牌）／一般 OSM／衛星（國土測繪正射影像＋門牌標籤），圖層選擇會記住。",
     "minVersionCode": 0
   },
   "offline": {
-    "versionCode": 14,
-    "versionName": "1.12-off-line",
-    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-v14/Siteinfo-off-line.apk",
-    "sha256": "e02b9a52f435c4514e47208e438cdd869eecfd7117cf2abbdb668570f538ecc2",
-    "notes": "新增 GitHub 自動更新：開啟 App 自動檢查新版，下載驗證後按安裝覆寫升級，站點資料與離線地圖保留。",
+    "versionCode": 15,
+    "versionName": "1.13-off-line",
+    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-v15/Siteinfo-off-line.apk",
+    "sha256": "dfcd8575d35435759187e74b0a773c94083ee7d140ecb8aee2dd60b15376a100",
+    "notes": "地圖圖資統一：內政部（預設，z19 門牌）／一般 OSM／衛星（國土測繪正射影像＋門牌標籤），圖層選擇會記住。離線圖磚下載維持不變。",
     "minVersionCode": 0
   }
 }
