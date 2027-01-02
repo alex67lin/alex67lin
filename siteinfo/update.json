@@ -1,18 +1,18 @@
 {
   "online": {
-    "versionCode": 21,
-    "versionName": "1.18-on-line",
-    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-v21/Siteinfo-on-line.apk",
-    "sha256": "43de96b185dd8e84f3a3b0114020e6167e7a1704ea6583dec61f186f4997b356",
-    "notes": "地圖操作殘影修正：縮放時不再新舊圖磚/圖釘疊影，手勢結束圖釘單份顯示，平移不變。標題單行、匯入/匯出/更新間距防誤按維持。",
+    "versionCode": 22,
+    "versionName": "1.19-on-line",
+    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-v22/Siteinfo-on-line.apk",
+    "sha256": "737f022600de737ff85e2a5273f95fdd419021279302c1c9d11201be3a69a70c",
+    "notes": "返回目前位置圓鈕移到地圖中間靠右，不擋圖層/縮放/底部選單；選單太高會撞到時自動上移避開。標題單行、匯入/匯出/更新間距維持。",
     "minVersionCode": 0
   },
   "offline": {
-    "versionCode": 21,
-    "versionName": "1.19-off-line",
-    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-v21/Siteinfo-off-line.apk",
-    "sha256": "7678940a4b7d01dca4e182cb35bac837d6b412acb6d03a738fd046e1b4a891e4",
-    "notes": "地圖操作殘影修正：縮放時不再新舊圖磚/圖釘疊影，手勢結束圖釘單份顯示，平移不變。標題單行、匯入/匯出/更新間距防誤按維持。",
+    "versionCode": 22,
+    "versionName": "1.20-off-line",
+    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-v22/Siteinfo-off-line.apk",
+    "sha256": "e6928f0e506f3158e2d7bb7c60a74bbf09df8340b27be30ab436500d56883633",
+    "notes": "返回目前位置圓鈕移到地圖中間靠右，不擋圖層/縮放/底部選單；選單太高會撞到時自動上移避開。標題單行、匯入/匯出/更新間距維持。",
     "minVersionCode": 0
   }
 }
