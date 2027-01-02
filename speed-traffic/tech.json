@@ -4016,7 +4016,8 @@
   "source": "新竹市警察局科技執法取締地點一覽表",
   "sourceUrl": "https://tra6.hccp.gov.tw/trafficweb/pages/camera",
   "date": "2026-12-30",
-  "coordEstimated": false
+  "coordEstimated": false,
+  "effectiveDate": "2027-01-12"
  },
  {
   "name": "新竹市北區中正路、竹光路口",
@@ -4121,7 +4122,8 @@
   "source": "新竹市警察局科技執法取締地點一覽表",
   "sourceUrl": "https://tra6.hccp.gov.tw/trafficweb/pages/camera",
   "date": "2026-12-30",
-  "coordEstimated": false
+  "coordEstimated": false,
+  "effectiveDate": "2027-01-12"
  },
  {
   "name": "新竹市北區經國路二段、中正路口",
@@ -4241,7 +4243,8 @@
   "source": "新竹市警察局科技執法取締地點一覽表",
   "sourceUrl": "https://tra6.hccp.gov.tw/trafficweb/pages/camera",
   "date": "2026-12-30",
-  "coordEstimated": false
+  "coordEstimated": false,
+  "effectiveDate": "2027-01-12"
  },
  {
   "name": "新竹市東區光復路544巷與光復路口",
@@ -4271,7 +4274,8 @@
   "source": "新竹市警察局科技執法取締地點一覽表",
   "sourceUrl": "https://tra6.hccp.gov.tw/trafficweb/pages/camera",
   "date": "2026-12-30",
-  "coordEstimated": false
+  "coordEstimated": false,
+  "effectiveDate": "2027-01-12"
  },
  {
   "name": "新竹市東區光復路二段、學府路口",
@@ -4346,7 +4350,8 @@
   "source": "新竹市警察局科技執法取締地點一覽表",
   "sourceUrl": "https://tra6.hccp.gov.tw/trafficweb/pages/camera",
   "date": "2026-12-30",
-  "coordEstimated": false
+  "coordEstimated": false,
+  "effectiveDate": "2027-01-12"
  },
  {
   "name": "新竹市東區寶山路、高翠路口",
@@ -4496,7 +4501,8 @@
   "source": "新竹市警察局科技執法取締地點一覽表",
   "sourceUrl": "https://tra6.hccp.gov.tw/trafficweb/pages/camera",
   "date": "2026-12-30",
-  "coordEstimated": false
+  "coordEstimated": false,
+  "effectiveDate": "2027-01-12"
  },
  {
   "name": "新竹市東區金山街、介壽路口",
@@ -4541,7 +4547,8 @@
   "source": "新竹市警察局科技執法取締地點一覽表",
   "sourceUrl": "https://tra6.hccp.gov.tw/trafficweb/pages/camera",
   "date": "2026-12-30",
-  "coordEstimated": false
+  "coordEstimated": false,
+  "effectiveDate": "2027-01-12"
  },
  {
   "name": "新竹市香山區中華路四段、經國路三段(南端)",
@@ -6509,7 +6516,8 @@
   "source": "臺南市政府警察局新增8處科技執法公告(2026-12-17宣布,2027-03-18啟用)",
   "sourceUrl": "https://n.yam.com/Article/20261217344391",
   "date": "2026-12-17",
-  "coordEstimated": true
+  "coordEstimated": true,
+  "effectiveDate": "2027-03-18"
  },
  {
   "name": "安南區仁安路與海佃路口",
@@ -6524,7 +6532,8 @@
   "source": "臺南市政府警察局新增8處科技執法公告(2026-12-17宣布,2027-03-18啟用)",
   "sourceUrl": "https://n.yam.com/Article/20261217344391",
   "date": "2026-12-17",
-  "coordEstimated": true
+  "coordEstimated": true,
+  "effectiveDate": "2027-03-18"
  },
  {
   "name": "安平區安北路聲音照相設備設置路段",
@@ -6626,7 +6635,8 @@
   "source": "臺南市政府警察局新增8處科技執法公告(2026-12-17宣布,2027-03-18啟用)",
   "sourceUrl": "https://n.yam.com/Article/20261217344391",
   "date": "2026-12-17",
-  "coordEstimated": true
+  "coordEstimated": true,
+  "effectiveDate": "2027-03-18"
  },
  {
   "name": "東區東門路和崇學路口",
@@ -6776,7 +6786,8 @@
   "source": "臺南市政府警察局新增8處科技執法公告(2026-12-17宣布,2027-03-18啟用)",
   "sourceUrl": "https://n.yam.com/Article/20261217344391",
   "date": "2026-12-17",
-  "coordEstimated": true
+  "coordEstimated": true,
+  "effectiveDate": "2027-03-18"
  },
  {
   "name": "高鐵臺南站U型車道自動辨識違規停車及不依標線行駛科技執法系統",
@@ -6806,7 +6817,8 @@
   "source": "臺南市政府警察局新增8處科技執法公告(2026-12-17宣布,2027-03-18啟用)",
   "sourceUrl": "https://n.yam.com/Article/20261217344391",
   "date": "2026-12-17",
-  "coordEstimated": true
+  "coordEstimated": true,
+  "effectiveDate": "2027-03-18"
  },
  {
   "name": "臺東縣成功鎮臺11線126.13~129.61K(小馬段)",
@@ -9760,6 +9772,7 @@
   "source": "中央社：澎湖興仁圓環科技執法順延3/1實施",
   "sourceUrl": "https://www.cna.com.tw/news/ahel/202612310152.aspx",
   "date": "2026-12-31",
-  "coordEstimated": true
+  "coordEstimated": true,
+  "effectiveDate": "2027-03-01"
  }
 ]
