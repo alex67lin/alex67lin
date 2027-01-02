@@ -1,8 +1,8 @@
 {
-  "versionCode": 21,
-  "versionName": "3.0",
-  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/ul-v3.0/UL-Interference-Hunter-v3.0.apk",
-  "sha256": "f5cbf97f743ae634901d9f5f6a1150148fce6946079c07f32a89af01e533167e",
-  "notes": "緊急修復 v2.9 一開就閃退：cellfile 背景載入與測速執行緒重寫，啟動防護+crash log。",
+  "versionCode": 22,
+  "versionName": "3.1",
+  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/ul-v3.1/UL-Interference-Hunter-v3.1.apk",
+  "sha256": "8a3ef7d4c761758ca66743a94a71e9ba4bf90236f97fdd4fa385b64eae6734f8",
+  "notes": "地圖長按標記：長按落紅針才出現地址/座標與導航（路線預覽）/街景/分享座標/取消標記，平時不顯示；地圖上緣完整露出、標題列單行不擠。",
   "minVersionCode": 0
 }
