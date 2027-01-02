@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "1.13",
-  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteview-v1.13/SiteView-v1.13.apk",
-  "sha256": "0f2e1953dd09e99f67e353198604d6ebb834ae16cce278ea6e29890010633899",
-  "notes": "地圖殘影修正：縮放時不再出現圖磚/圖釘新舊疊影，手勢中覆蓋層暫隱、結束單份顯示，平移不變。實景顯示、照片、扇形與相簿行為不變。",
+  "versionCode": 15,
+  "versionName": "1.14",
+  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteview-v1.14/SiteView-v1.14.apk",
+  "sha256": "9964a4f1445198862589de32431a782b4aa59159b748e1c0d74036a6136f1d8c",
+  "notes": "返回目前位置圓鈕移到地圖中間靠右，清除扇形留右下，不擋圖層/GPS膠囊/縮放/長按選單。實景顯示、照片、扇形與相簿行為不變。",
   "minVersionCode": 0
 }
