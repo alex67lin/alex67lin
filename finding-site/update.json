@@ -1,8 +1,8 @@
 {
-  "versionCode": 23,
-  "versionName": "2.12",
-  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/finding-site-v2.12/FindingSite-v2.12.apk",
-  "sha256": "8d42387e98a210cf8f40e5cc6238d9358fdc74dbe1e5d49f9dfbaa442c838b73",
-  "notes": "返回目前位置圓鈕下移到地圖下方四分之三靠右，不擋打卡鈕/圖層/縮放。覆蓋保留紀錄與照片。",
-  "minVersionCode": 0
+  "versionCode": 24,
+  "versionName": "2.13",
+  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/finding-site-v2.13/FindingSite-v2.13.apk",
+  "sha256": "4ca68bd3b54569eca1250b313dae53817f55fba6b8b00fa0c849dc6b79e0e799",
+  "notes": "白名單授權（預設鎖住，登記裝置碼開通）＋開啟程式強制升版。覆蓋保留紀錄與照片。",
+  "minVersionCode": 24
 }
