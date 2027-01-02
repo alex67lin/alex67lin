@@ -1,1 +1,8 @@
-{"apkUrl":"https://github.com/alex67lin/alex67lin/releases/download/siteview-v1.15/SiteView-v1.15.apk","minVersionCode":0,"notes":"返回目前位置圓鈕由地圖中間靠右下移到下方 3/4 靠右，長按選單出現會擋時自動上移避開清除扇形鈕。實景顯示、照片、扇形與相簿行為不變。","sha256":"ce5ed23c9d5cba7cb738cef54e40f6d187f852eea63b8fd7b2b8dd1a74386ef7","versionCode":16,"versionName":"1.15"}
+{
+  "versionCode": 17,
+  "versionName": "1.16",
+  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteview-v1.16/SiteView-v1.16.apk",
+  "sha256": "ee9a47d61bc05f9d6d2064399122a7115fe83c139afa2fab9bf1589e00c31449",
+  "notes": "白名單授權鎖：只有登記裝置能使用（安裝後顯示 SV 裝置碼，登記後重新檢查開通）；有新版必須更新才能繼續使用。照片、紀錄、扇形與站高保留。",
+  "minVersionCode": 0
+}
