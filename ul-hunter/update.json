@@ -1,1 +1,8 @@
-{"apkUrl":"https://github.com/alex67lin/alex67lin/releases/download/ul-v2.7/UL-Interference-Hunter-v2.7.apk","minVersionCode":0,"notes":"地圖圖資統一：內政部（預設，z19 門牌）／一般 OSM／衛星（正射影像＋門牌疊加），選擇會記住。其餘版面功能不變。","sha256":"1742634523712409c0426e32ecdeb184cb687fc3db1b9a815bf128161c30855a","versionCode":18,"versionName":"2.7"}
+{
+  "versionCode": 19,
+  "versionName": "2.8",
+  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/ul-v2.8/UL-Interference-Hunter-v2.8.apk",
+  "sha256": "7bbf6b177012c100cf285b4bd99e7f42eb89fac43ee5328b28813b1bb5ef797a",
+  "notes": "地圖站台扇形放大抑制：z17 起封頂縮小、z18-19 小楔形半透明，門牌優先可讀，中心點保留。",
+  "minVersionCode": 0
+}
