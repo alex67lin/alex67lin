@@ -1,8 +1,8 @@
 {
-  "versionCode": 26,
-  "versionName": "3.5",
-  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/ul-v3.5/UL-Interference-Hunter-v3.5.apk",
-  "sha256": "8adc3a57bcf52da3e0a04c6b04867fea45f425efbf959b58e304e255895a9e44",
-  "notes": "返回目前位置圓鈕下移到地圖下方四分之三靠右，長按選單出現時上移避開，不擋圖層小鈕與縮放鈕。",
-  "minVersionCode": 0
+  "versionCode": 27,
+  "versionName": "3.6",
+  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/ul-v3.6/UL-Interference-Hunter-v3.6.apk",
+  "sha256": "68b6805ac7bd7ec2252c3134c7fd07465e82915217f7d5759b8f81e2955fe4b2",
+  "notes": "裝置鎖（白名單授權，預設鎖定顯示裝置碼登記開通）＋強制升版（有新版必須更新才能用，斷網寬限7天）。",
+  "minVersionCode": 27
 }
