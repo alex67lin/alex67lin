@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "1.10",
-  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/fakegps-v1.10/FakeGPS-v1.10.apk",
-  "sha256": "b9a23026ce81106a081263df268969cdacddc8a5c904689b91b42ace11c33535",
-  "notes": "地圖操作殘影修正：關閉圖磚淡入淡出，縮放時暫隱覆蓋層、結束單份顯示，平移不隱藏。"
+  "versionCode": 12,
+  "versionName": "1.11",
+  "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/fakegps-v1.11/FakeGPS-v1.11.apk",
+  "sha256": "506f48483cca93df61e7fe751bd3fdb9c74f9b74132e92932e7e6f4605caf9d8",
+  "notes": "返回目前位置準心改為圓鈕，移到地圖中間靠右；圖層切換與縮放鈕上移避開，不擋其他按鈕。"
 }
