@@ -1,10 +1,10 @@
 {
   "ro": {
-    "versionCode": 1,
-    "versionName": "1.0-ro",
-    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-ro-v1/Siteinfo-RO.apk",
-    "sha256": "9d9af8c7707ab7754de02c6dfa9272db0843df5a097136569bcbf8ccc7319de3",
-    "notes": "Site Info RO 版首版：獨立安裝、取消匯出、只能匯入、無白名單鎖定、開啟強制升版。",
+    "versionCode": 2,
+    "versionName": "1.1-ro",
+    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-ro-v2/Siteinfo-RO.apk",
+    "sha256": "bd3e446854e68ac9fe21b5ff2bd025e1aa87e7b67af2d746ca4e57c9abc01a3d",
+    "notes": "一般圖層修正：改用 CARTO 底圖（OSM 資料），解決 403 Access blocked。",
     "minVersionCode": 0
   }
 }
