@@ -1,18 +1,18 @@
 {
   "online": {
-    "versionCode": 19,
-    "versionName": "1.16-on-line",
-    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-v19/Siteinfo-on-line.apk",
-    "sha256": "2cbe57e0a73d4e9d3ad1c1d339fafc76d5950e58c40ef88814d7fb191597656e",
-    "notes": "標題列排版修正：Site Info／Site Map 標題單行不換行，匯入／匯出／更新按鈕間距緊湊靠右。",
+    "versionCode": 20,
+    "versionName": "1.17-on-line",
+    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-v20/Siteinfo-on-line.apk",
+    "sha256": "6966a6f5a169d16243497658db2b715a8693f3d87ecbfc455843ad363f0f9577",
+    "notes": "標題列按鈕間距加大防誤按：匯入／匯出／更新觸控範圍放大，標題仍單行。",
     "minVersionCode": 0
   },
   "offline": {
-    "versionCode": 19,
-    "versionName": "1.17-off-line",
-    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-v19/Siteinfo-off-line.apk",
-    "sha256": "8e680c2d5166611605a4a4add2c3cfec793ae9a0991d86ca2d35543254563933",
-    "notes": "標題列排版修正：Site Info／Site Map 標題單行不換行，匯入／匯出／更新按鈕間距緊湊靠右。地圖頁「離線地圖」按鈕縮寫為「離線」，功能不變。",
+    "versionCode": 20,
+    "versionName": "1.18-off-line",
+    "apkUrl": "https://github.com/alex67lin/alex67lin/releases/download/siteinfo-v20/Siteinfo-off-line.apk",
+    "sha256": "4dcef805a684d47bd27304ef4a4ed635f8b2316f6059f739bc9f72bc6f304a4f",
+    "notes": "標題列按鈕間距加大防誤按：匯入／匯出／更新觸控範圍放大，標題仍單行。地圖頁「離線」按鈕同步加大。",
     "minVersionCode": 0
   }
 }
